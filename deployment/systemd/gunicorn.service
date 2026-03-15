@@ -1,0 +1,14 @@
+[Unit]
+Description=Gunicorn daemon for portfolio_pro
+After=network.target
+
+[Service]
+User=django
+Group=www-data
+WorkingDirectory=/home/django/portfolio_pro
+EnvironmentFile=/home/django/portfolio_pro/.env
+ExecStart=/home/django/portfolio_pro/.venv/bin/gunicorn --workers 3 --bind unix:/run/gunicorn.sock config.wsgi:application
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

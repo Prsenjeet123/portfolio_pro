@@ -1,0 +1,4 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="section"><div class="container two-col"><div><h1>Experience</h1>{% for item in experiences %}<div class="card mb-2"><h3>{{ item.role }}</h3><p><strong>{{ item.company }}</strong> • {{ item.location }}</p><ul>{% for bullet in item.bullet_points %}<li>{{ bullet }}</li>{% endfor %}</ul></div>{% endfor %}</div><div><h2>Education</h2>{% for item in educations %}<div class="card mb-2"><h3>{{ item.degree }}</h3><p>{{ item.institution }}</p></div>{% endfor %}<h2>Certifications</h2>{% for item in certifications %}<div class="card mb-2"><h3>{{ item.name }}</h3><p>{{ item.issuer }}</p></div>{% endfor %}<h2>Achievements</h2>{% for item in achievements %}<div class="card mb-2"><h3>{{ item.title }}</h3><p>{{ item.description }}</p></div>{% endfor %}</div></div></section>
+{% endblock %}

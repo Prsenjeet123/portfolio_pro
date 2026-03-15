@@ -1,0 +1,231 @@
+[
+  {
+    "model": "portfolio.siteprofile",
+    "pk": 1,
+    "fields": {
+      "full_name": "Prsenjeet Kumar",
+      "professional_title": "Senior Backend Software Engineer | Python, Django, FastAPI, AWS",
+      "short_intro": "Backend Software Engineer with 3+ years of experience building scalable APIs, cloud-native systems, and real-time healthcare platform features.",
+      "full_bio": "I build production-grade backend systems using Python, Django, FastAPI, PostgreSQL, Redis, and AWS. My experience includes real-time IoT integrations, REST API design, cloud deployment, production issue resolution, and data-driven platform development.",
+      "email": "adventrousprince.9@gmail.com",
+      "phone": "+91 6387320261",
+      "location": "Gurugram, Haryana, India",
+      "linkedin_url": "https://www.linkedin.com/in/prsenjeet-kumar-207252206/",
+      "github_url": "https://github.com/yourusername",
+      "hero_cta_primary_text": "Explore Projects",
+      "hero_cta_primary_url": "/projects/",
+      "seo_title": "Prsenjeet Kumar | Backend Software Engineer Portfolio",
+      "seo_description": "Professional portfolio of Prsenjeet Kumar built with Django.",
+      "is_active": true,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skillcategory",
+    "pk": 1,
+    "fields": {
+      "name": "Languages",
+      "sort_order": 1,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skillcategory",
+    "pk": 2,
+    "fields": {
+      "name": "Frameworks",
+      "sort_order": 2,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skillcategory",
+    "pk": 3,
+    "fields": {
+      "name": "Databases & Cloud",
+      "sort_order": 3,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "name": "Python",
+      "proficiency": 92,
+      "highlight": true,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 2,
+    "fields": {
+      "category": 2,
+      "name": "Django",
+      "proficiency": 88,
+      "highlight": true,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 3,
+    "fields": {
+      "category": 2,
+      "name": "FastAPI",
+      "proficiency": 90,
+      "highlight": true,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 4,
+    "fields": {
+      "category": 3,
+      "name": "PostgreSQL",
+      "proficiency": 82,
+      "highlight": true,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 5,
+    "fields": {
+      "category": 3,
+      "name": "Redis",
+      "proficiency": 75,
+      "highlight": false,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 6,
+    "fields": {
+      "category": 3,
+      "name": "AWS",
+      "proficiency": 85,
+      "highlight": true,
+      "created_at": "2026-03-06T00:00:00Z",
+      "updated_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "projects.project",
+    "pk": 1,
+    "fields": {
+      "title": "ClearWellness Member Records Module",
+      "slug": "clearwellness-member-records-module",
+      "short_description": "Admin workflows for member lifecycle management and device unlinking.",
+      "description": "Designed backend workflows for member status changes, automated device unlinking, coach validation, and audit-safe operations.",
+      "tech_stack": "Python, FastAPI, AWS, DynamoDB, InfluxDB",
+      "github_url": "",
+      "demo_url": "",
+      "is_featured": true,
+      "is_published": true,
+      "sort_order": 1,
+      "created_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "projects.project",
+    "pk": 2,
+    "fields": {
+      "title": "Resource Mapping Tool",
+      "slug": "resource-mapping-tool",
+      "short_description": "Internal Django application for team allocation tracking and reporting.",
+      "description": "Built an internal resource management solution using Django, relational schema design, reporting, and RESTful operations.",
+      "tech_stack": "Django, Python, SQL, MySQL, REST API",
+      "github_url": "",
+      "demo_url": "",
+      "is_featured": true,
+      "is_published": true,
+      "sort_order": 2,
+      "created_at": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "resume.education",
+    "pk": 1,
+    "fields": {
+      "institution": "Shaheed Bhagat Singh State Technical Campus, Ferozepur, Punjab",
+      "degree": "Bachelor of Technology",
+      "field_of_study": "Computer Software Engineering",
+      "start_date": "2018-06-01",
+      "end_date": "2022-06-30",
+      "description": "Bachelor's degree in Computer Software Engineering.",
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "resume.experience",
+    "pk": 1,
+    "fields": {
+      "company": "VVDN Technologies",
+      "role": "Senior Software Engineer (Backend \u2013 Python)",
+      "location": "Gurugram, Haryana",
+      "start_date": "2022-06-01",
+      "end_date": null,
+      "is_current": true,
+      "summary": "Backend engineering for real-time healthcare platform services.",
+      "achievements": "Architected and developed backend services using Python and FastAPI.\nDesigned secure RESTful APIs.\nIntegrated third-party device platforms.\nOptimized cloud database operations.\nResolved critical production bugs.",
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "resume.certification",
+    "pk": 1,
+    "fields": {
+      "name": "Google Cloud Certified \u2013 Associate Cloud Engineer",
+      "issuer": "Google Cloud",
+      "issue_date": "2025-01-01",
+      "credential_url": "",
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "resume.certification",
+    "pk": 2,
+    "fields": {
+      "name": "Google Cloud Certified \u2013 Professional Cloud Architect",
+      "issuer": "Google Cloud",
+      "issue_date": "2026-01-01",
+      "credential_url": "",
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "resume.achievement",
+    "pk": 1,
+    "fields": {
+      "title": "Promoted to Senior Software Engineer",
+      "description": "Promoted for consistent technical contributions and ownership.",
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "blog.blogpost",
+    "pk": 1,
+    "fields": {
+      "title": "How I Build Reliable Backend Systems",
+      "slug": "how-i-build-reliable-backend-systems",
+      "excerpt": "A short engineering note about scalability and ownership.",
+      "body": "Use this optional blog app to publish learning notes, case studies, and project updates.",
+      "is_published": true,
+      "published_at": "2026-03-06T00:00:00Z"
+    }
+  }
+]

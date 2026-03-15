@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Portfolio{% endblock %}</title>
+    <meta name="description" content="Professional software engineer portfolio">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <div class="site-bg"></div>
+
+    <header class="navbar">
+        <div class="container nav-wrap">
+
+            <div class="brand-wrapper">
+                <a href="/" class="brand">Prsenjeet<span>.</span></a>
+
+                <div class="brand-popup">
+                    <h4>How this portfolio was built</h4>
+                    <p>
+                        Built as a professional backend portfolio using Django, Python, HTML, CSS,
+                        PostgreSQL, Redis, and AWS-ready deployment structure.
+                    </p>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#resume">Resume</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#github-projects">GitHub</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="/media/resume/prsenjeet_resume.pdf" class="btn btn-sm btn-outline" download>
+                Download CV
+            </a>
+        </div>
+    </header>
+
+    <main>
+        {% if messages %}
+        <div class="container" style="margin-top: 20px;">
+            {% for message in messages %}
+               <div class="alert-message" id="message-alert">
+                   {{ message }}
+               </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© {% now "Y" %} Prsenjeet Kumar. Built with Django.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Prsenjeet123" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/prsenjeet-kumar" target="_blank">LinkedIn</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+    setTimeout(function () {
+        const msg = document.getElementById("message-alert");
+        if (msg) {
+            msg.style.transition = "opacity 0.5s ease";
+            msg.style.opacity = "0";
+            setTimeout(() => msg.remove(), 500);
+        }
+    }, 3000);  // disappears after 3 seconds
+</script>
+</body>
+</html>
